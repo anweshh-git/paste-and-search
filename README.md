@@ -188,8 +188,6 @@ This is a learning project, but suggestions and bug reports are very welcome.
 
 Built by **Anwesh**, a computer engineering student learning to build things properly.
 
-- GitHub: [@your-username](https://github.com/your-username)
-- LinkedIn / Portfolio: _add your link_
 
 If this helped you, a ⭐ would make my day.
 
